@@ -33,7 +33,7 @@ codex plugin marketplace add miguelangelxramirez/ios-design-audit
 codex plugin add ios-design-audit@ios-design-audit
 ```
 
-Codex runs commands in a sandbox that can't reach the simulator. When it asks to run `iosdesign` outside the sandbox, approve it. `codex exec` can't ask, so the capture fails there with `CoreSimulatorService connection became invalid`.
+Codex runs commands in a sandbox that can block the simulator. The capture then fails with `CoreSimulatorService connection became invalid`, as it did for us with `codex exec`. In a normal session, Codex can ask you to run `iosdesign` outside the sandbox.
 
 Use one of the three. The first run compiles a small Swift file, which takes a few seconds.
 
