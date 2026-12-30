@@ -1,0 +1,38 @@
+{
+  "name": "ios-design-audit",
+  "version": "0.1.0",
+  "description": "Check an iOS screen in Light, Dark, large text, Increase Contrast and Reduce Transparency, measure what breaks, and fix the design. Runs on the simulator you already have open.",
+  "author": {
+    "name": "miguelangelxramirez",
+    "url": "https://github.com/miguelangelxramirez"
+  },
+  "homepage": "https://github.com/miguelangelxramirez/ios-design-audit",
+  "repository": "https://github.com/miguelangelxramirez/ios-design-audit",
+  "license": "MIT",
+  "keywords": [
+    "ios",
+    "swiftui",
+    "design",
+    "liquid-glass",
+    "accessibility",
+    "dynamic-type",
+    "simulator"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "iOS Design Audit",
+    "shortDescription": "See and fix an iOS screen in six settings",
+    "longDescription": "Check an iOS screen in Light, Dark, large text, Increase Contrast and Reduce Transparency, measure what breaks, and fix the design. Runs on the simulator you already have open. Needs macOS with Xcode.",
+    "developerName": "miguelangelxramirez",
+    "category": "Design",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://github.com/miguelangelxramirez/ios-design-audit",
+    "defaultPrompt": [
+      "Audit the design of this screen and fix it.",
+      "Check this screen in Dark Mode and with large text."
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "name": "ios-design-audit",
+  "description": "ios-design-audit for Claude Code: the skill and its command-line tool.",
+  "owner": {
+    "name": "miguelangelxramirez",
+    "url": "https://github.com/miguelangelxramirez"
+  },
+  "plugins": [
+    {
+      "name": "ios-design-audit",
+      "source": "./",
+      "description": "Check an iOS screen in Light, Dark, large text, Increase Contrast and Reduce Transparency, measure what breaks, and fix the design. Runs on the simulator you already have open.",
+      "category": "design",
+      "tags": [
+        "ios",
+        "swiftui",
+        "design",
+        "liquid-glass",
+        "accessibility",
+        "dynamic-type",
+        "simulator"
+      ]
+    }
+  ]
+}

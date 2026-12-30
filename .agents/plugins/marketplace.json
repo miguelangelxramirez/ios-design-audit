@@ -1,0 +1,20 @@
+{
+  "name": "ios-design-audit",
+  "interface": {
+    "displayName": "iOS Design Audit"
+  },
+  "plugins": [
+    {
+      "name": "ios-design-audit",
+      "source": {
+        "source": "local",
+        "path": "./codex"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Design"
+    }
+  ]
+}
