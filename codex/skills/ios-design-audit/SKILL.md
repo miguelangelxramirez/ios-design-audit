@@ -16,6 +16,8 @@ Code that looks right often breaks on screen. Don't judge a screen from its code
 
 With `--bundle` it relaunches the app to check Reduce Transparency too. Use it only if the app opens on the screen you're checking, or pass `--launch-arg` to get there. With several booted simulators, pass `--device <udid>`.
 
+If simulator commands fail with `CoreSimulatorService connection became invalid`, the sandbox is blocking them. This is normal in Codex. Ask for approval to run `iosdesign` outside the sandbox. If you can't ask, stop and tell the person what to allow. Don't look for a way around it.
+
 ## Workflow
 
 1. **Know the screen.** Read its code. In one line each: who uses it, the one thing they came to do, and what must stand out. If the project has its own design rules, colors or components, they win over anything here.
